@@ -35,8 +35,8 @@ jobs:
           HIDE_PROJECTS: NEW-SAFEMARKET-JSON,SafeMarket-Update,DisneyClient-Menu,SafeMarket-Server,profile-readme-test,SAFEMARKETV2-ENDPOINTDISCORD,PUBLIC,dbs,db,DisneyClient-Parser,Discord-IPGrabber
           PROJECTS_COUNT: 8
           PIN_PROJECTS: Lushvae-private
-          LANG_OVERRIDE: Lushvae-private=C++
-          COMMIT_OVERRIDE: Lisyum=14148,TFM-Bugar-Lab=+232
+          LANG_OVERRIDE: Lushvae-private=C++,Lushy=C
+          COMMIT_OVERRIDE: Lisyum=14148,TFM-Bugar-Lab=+232,Lushy=1339
           STAR_OVERRIDE: DisneyClient=3/1
           EXTRA_EMAILS: ${{ secrets.EXTRA_EMAILS }}
           LANG_FOCUS: C++,Rust,C,Go,Kotlin,ActionScript,Lua,Java,Smali
