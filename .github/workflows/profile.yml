@@ -15,19 +15,25 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 20
     env:
       STATS_TOKEN: ${{ secrets.STATS_TOKEN }}
+      EXTRA_EMAILS: ${{ secrets.EXTRA_EMAILS }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v5
         with:
-          node-version: 20
+          node-version: 24
 
       - name: Generate stat cards
-        if: env.STATS_TOKEN != ''
-        run: node scripts/stats.mjs
+        if: env.STATS_TOKEN != '' && env.EXTRA_EMAILS != ''
+        run: |
+          for i in 1 2 3 4 5; do
+            node scripts/stats.mjs && exit 0
+            sleep 20
+          done
+          exit 1
         env:
           GH_USER: ${{ github.repository_owner }}
           OUT_DIR: assets/generated
@@ -36,9 +42,9 @@ jobs:
           PROJECTS_COUNT: 8
           PIN_PROJECTS: Lushvae-private
           LANG_OVERRIDE: Lushvae-private=C++,Lushy=C
-          COMMIT_OVERRIDE: Lisyum=14148,TFM-Bugar-Lab=+232,Lushy=1339
-          STAR_OVERRIDE: DisneyClient=3/1
-          EXTRA_EMAILS: ${{ secrets.EXTRA_EMAILS }}
+          COMMIT_OVERRIDE: Lisyum=+13120,TFM-Bugar-Lab=+232,Lushy=+1337
+          STAR_OVERRIDE: DisneyClient=+3/+1,Transformice-Packet-AOB=+2,cli-transformice=+1,swf-creator=+1
+          PUBLIC_KEEP: Transformice-Packet-AOB,cli-transformice,swf-creator,SecureSWF-decompiler-Safemarket,DISNEY-V2-SRC
           LANG_FOCUS: C++,Rust,C,Go,Kotlin,ActionScript,Lua,Java,Smali
           MEMBER_SINCE: 2019-06
 
