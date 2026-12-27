@@ -37,7 +37,7 @@ jobs:
         env:
           GH_USER: ${{ github.repository_owner }}
           OUT_DIR: assets/generated
-          EXCLUDE_REPOS: GCam-cracked,SecLists,test,de-pixelate_gaV-O6NPWrI
+          EXCLUDE_REPOS: ${{ secrets.EXCLUDE_REPOS }}
           HIDE_PROJECTS: ${{ secrets.HIDE_PROJECTS }}
           PROJECTS_COUNT: 8
           PIN_PROJECTS: Lushvae-private
