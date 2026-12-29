@@ -8,7 +8,7 @@
   <text x="112" y="101" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" fill="#E6EDF3" font-weight="700">Lushvae.xyz</text>
   <text x="112" y="123" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#9FB0C8" font-weight="400">Transformice menu · Free &amp; paid plans (Core, Flow, Apex)</text>
   <text x="952" y="101" font-family="'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="12" fill="#64D2FF" font-weight="400" text-anchor="end">lushvae.xyz ↗</text>
-  <text x="952" y="123" font-family="'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="12" fill="#5A6B85" font-weight="400" text-anchor="end">4,038 commits · C++ · active Dec 2026</text>
+  <text x="952" y="123" font-family="'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="12" fill="#5A6B85" font-weight="400" text-anchor="end">4,056 commits · C++ · active Dec 2026</text>
   <text x="32" y="182" font-family="'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="10.5" fill="#5A6B85" font-weight="400" letter-spacing="2">REPOSITORY</text>
   <text x="400" y="182" font-family="'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="10.5" fill="#5A6B85" font-weight="400" letter-spacing="2">ACCESS</text>
   <text x="500" y="182" font-family="'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="10.5" fill="#5A6B85" font-weight="400" letter-spacing="2">LANGUAGE</text>
@@ -29,8 +29,8 @@
   <circle cx="504" cy="247" r="4" fill="#f34b7d"/>
   <text x="514" y="251" font-family="'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="12" fill="#9FB0C8" font-weight="400">C++</text>
   <rect x="640" y="244" width="160" height="5" rx="2.5" fill="#131A26"/>
-  <rect x="640" y="244" width="45.6" height="5" rx="2.5" fill="#FF6B35"/>
-  <text x="870" y="251" font-family="'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="12.5" fill="#E6EDF3" font-weight="400" text-anchor="end">4,035</text>
+  <rect x="640" y="244" width="45.8" height="5" rx="2.5" fill="#FF6B35"/>
+  <text x="870" y="251" font-family="'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="12.5" fill="#E6EDF3" font-weight="400" text-anchor="end">4,053</text>
   <text x="968" y="251" font-family="'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="12" fill="#5A6B85" font-weight="400" text-anchor="end">Dec 2026</text>
   <line x1="32" y1="262" x2="968" y2="262" stroke="#131A26"/>
   <text x="32" y="283" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#E6EDF3" font-weight="600">Lushy</text>

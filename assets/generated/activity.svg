@@ -1,14 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="400" viewBox="0 0 1000 400" fill="none" role="img" aria-label="Activity: 28633 contributions, 28610 commits">
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="400" viewBox="0 0 1000 400" fill="none" role="img" aria-label="Activity: 28726 contributions, 28704 commits">
   <rect x="0.5" y="0.5" width="999" height="399" rx="12" fill="#0B0E14" stroke="#1B2436"/>
 <text x="32" y="44" font-family="'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="11" fill="#5A6B85" font-weight="400" letter-spacing="2.5">ACTIVITY</text>
   <text x="32" y="84" font-family="'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="13" fill="#5A6B85" font-weight="400">contributions</text>
-  <text x="352" y="84" font-family="'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="13" fill="#E6EDF3" font-weight="400" text-anchor="end">28,633</text>
+  <text x="352" y="84" font-family="'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="13" fill="#E6EDF3" font-weight="400" text-anchor="end">28,726</text>
   <text x="32" y="110" font-family="'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="13" fill="#5A6B85" font-weight="400">commits</text>
-  <text x="352" y="110" font-family="'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="13" fill="#E6EDF3" font-weight="400" text-anchor="end">28,610</text>
+  <text x="352" y="110" font-family="'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="13" fill="#E6EDF3" font-weight="400" text-anchor="end">28,704</text>
   <text x="32" y="136" font-family="'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="13" fill="#5A6B85" font-weight="400">repositories</text>
-  <text x="352" y="136" font-family="'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="13" fill="#E6EDF3" font-weight="400" text-anchor="end">22 public · 211 private</text>
+  <text x="352" y="136" font-family="'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="13" fill="#E6EDF3" font-weight="400" text-anchor="end">22 public · 212 private</text>
   <text x="32" y="162" font-family="'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="13" fill="#5A6B85" font-weight="400">current streak</text>
-  <text x="352" y="162" font-family="'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="13" fill="#E6EDF3" font-weight="400" text-anchor="end">2 days</text>
+  <text x="352" y="162" font-family="'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="13" fill="#E6EDF3" font-weight="400" text-anchor="end">3 days</text>
   <text x="32" y="188" font-family="'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="13" fill="#5A6B85" font-weight="400">longest streak</text>
   <text x="352" y="188" font-family="'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="13" fill="#E6EDF3" font-weight="400" text-anchor="end">124 days</text>
   <text x="32" y="214" font-family="'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="13" fill="#5A6B85" font-weight="400">best day</text>
@@ -65,7 +65,7 @@
   <rect x="474" y="134" width="8" height="8" rx="2" fill="#141A24"><title>2026-02-06: 0</title></rect>
   <rect x="474" y="144" width="8" height="8" rx="2" fill="#141A24"><title>2026-02-07: 0</title></rect>
   <rect x="484" y="84" width="8" height="8" rx="2" fill="#141A24"><title>2026-02-08: 0</title></rect>
-  <rect x="484" y="94" width="8" height="8" rx="2" fill="#3B2A1A"><title>2026-02-09: 1</title></rect>
+  <rect x="484" y="94" width="8" height="8" rx="2" fill="#141A24"><title>2026-02-09: 0</title></rect>
   <rect x="484" y="104" width="8" height="8" rx="2" fill="#141A24"><title>2026-02-10: 0</title></rect>
   <rect x="484" y="114" width="8" height="8" rx="2" fill="#141A24"><title>2026-02-11: 0</title></rect>
   <rect x="484" y="124" width="8" height="8" rx="2" fill="#141A24"><title>2026-02-12: 0</title></rect>
@@ -164,7 +164,7 @@
   <rect x="614" y="114" width="8" height="8" rx="2" fill="#141A24"><title>2026-05-13: 0</title></rect>
   <rect x="614" y="124" width="8" height="8" rx="2" fill="#141A24"><title>2026-05-14: 0</title></rect>
   <rect x="614" y="134" width="8" height="8" rx="2" fill="#3B2A1A"><title>2026-05-15: 9</title></rect>
-  <rect x="614" y="144" width="8" height="8" rx="2" fill="#7A3F22"><title>2026-05-16: 23</title></rect>
+  <rect x="614" y="144" width="8" height="8" rx="2" fill="#3B2A1A"><title>2026-05-16: 23</title></rect>
   <rect x="624" y="84" width="8" height="8" rx="2" fill="#3B2A1A"><title>2026-05-17: 2</title></rect>
   <rect x="624" y="94" width="8" height="8" rx="2" fill="#3B2A1A"><title>2026-05-18: 10</title></rect>
   <rect x="624" y="104" width="8" height="8" rx="2" fill="#3B2A1A"><title>2026-05-19: 3</title></rect>
@@ -257,7 +257,7 @@
   <rect x="744" y="104" width="8" height="8" rx="2" fill="#3B2A1A"><title>2026-08-11: 10</title></rect>
   <rect x="744" y="114" width="8" height="8" rx="2" fill="#3B2A1A"><title>2026-08-12: 8</title></rect>
   <rect x="744" y="124" width="8" height="8" rx="2" fill="#3B2A1A"><title>2026-08-13: 13</title></rect>
-  <rect x="744" y="134" width="8" height="8" rx="2" fill="#7A3F22"><title>2026-08-14: 28</title></rect>
+  <rect x="744" y="134" width="8" height="8" rx="2" fill="#3B2A1A"><title>2026-08-14: 28</title></rect>
   <rect x="744" y="144" width="8" height="8" rx="2" fill="#3B2A1A"><title>2026-08-15: 10</title></rect>
   <rect x="754" y="84" width="8" height="8" rx="2" fill="#3B2A1A"><title>2026-08-16: 1</title></rect>
   <rect x="754" y="94" width="8" height="8" rx="2" fill="#141A24"><title>2026-08-17: 0</title></rect>
@@ -275,7 +275,7 @@
   <rect x="764" y="144" width="8" height="8" rx="2" fill="#3B2A1A"><title>2026-08-29: 15</title></rect>
   <rect x="774" y="84" width="8" height="8" rx="2" fill="#7A3F22"><title>2026-08-30: 41</title></rect>
   <rect x="774" y="94" width="8" height="8" rx="2" fill="#3B2A1A"><title>2026-08-31: 3</title></rect>
-  <rect x="774" y="104" width="8" height="8" rx="2" fill="#7A3F22"><title>2026-09-01: 23</title></rect>
+  <rect x="774" y="104" width="8" height="8" rx="2" fill="#3B2A1A"><title>2026-09-01: 23</title></rect>
   <rect x="774" y="114" width="8" height="8" rx="2" fill="#D35A2E"><title>2026-09-02: 60</title></rect>
   <rect x="774" y="124" width="8" height="8" rx="2" fill="#7A3F22"><title>2026-09-03: 43</title></rect>
   <rect x="774" y="134" width="8" height="8" rx="2" fill="#3B2A1A"><title>2026-09-04: 12</title></rect>
@@ -286,28 +286,28 @@
   <rect x="784" y="104" width="8" height="8" rx="2" fill="#141A24"><title>2026-09-08: 0</title></rect>
   <rect x="784" y="114" width="8" height="8" rx="2" fill="#3B2A1A"><title>2026-09-09: 14</title></rect>
   <rect x="784" y="124" width="8" height="8" rx="2" fill="#7A3F22"><title>2026-09-10: 43</title></rect>
-  <rect x="784" y="134" width="8" height="8" rx="2" fill="#7A3F22"><title>2026-09-11: 22</title></rect>
+  <rect x="784" y="134" width="8" height="8" rx="2" fill="#3B2A1A"><title>2026-09-11: 22</title></rect>
   <rect x="784" y="144" width="8" height="8" rx="2" fill="#3B2A1A"><title>2026-09-12: 9</title></rect>
   <rect x="794" y="84" width="8" height="8" rx="2" fill="#3B2A1A"><title>2026-09-13: 4</title></rect>
   <rect x="794" y="94" width="8" height="8" rx="2" fill="#141A24"><title>2026-09-14: 0</title></rect>
-  <rect x="794" y="104" width="8" height="8" rx="2" fill="#D35A2E"><title>2026-09-15: 46</title></rect>
+  <rect x="794" y="104" width="8" height="8" rx="2" fill="#7A3F22"><title>2026-09-15: 46</title></rect>
   <rect x="794" y="114" width="8" height="8" rx="2" fill="#3B2A1A"><title>2026-09-16: 3</title></rect>
   <rect x="794" y="124" width="8" height="8" rx="2" fill="#3B2A1A"><title>2026-09-17: 1</title></rect>
   <rect x="794" y="134" width="8" height="8" rx="2" fill="#7A3F22"><title>2026-09-18: 30</title></rect>
   <rect x="794" y="144" width="8" height="8" rx="2" fill="#3B2A1A"><title>2026-09-19: 14</title></rect>
   <rect x="804" y="84" width="8" height="8" rx="2" fill="#3B2A1A"><title>2026-09-20: 1</title></rect>
   <rect x="804" y="94" width="8" height="8" rx="2" fill="#3B2A1A"><title>2026-09-21: 5</title></rect>
-  <rect x="804" y="104" width="8" height="8" rx="2" fill="#7A3F22"><title>2026-09-22: 24</title></rect>
-  <rect x="804" y="114" width="8" height="8" rx="2" fill="#FF6B35"><title>2026-09-23: 81</title></rect>
+  <rect x="804" y="104" width="8" height="8" rx="2" fill="#3B2A1A"><title>2026-09-22: 24</title></rect>
+  <rect x="804" y="114" width="8" height="8" rx="2" fill="#D35A2E"><title>2026-09-23: 81</title></rect>
   <rect x="804" y="124" width="8" height="8" rx="2" fill="#7A3F22"><title>2026-09-24: 42</title></rect>
-  <rect x="804" y="134" width="8" height="8" rx="2" fill="#D35A2E"><title>2026-09-25: 46</title></rect>
-  <rect x="804" y="144" width="8" height="8" rx="2" fill="#D35A2E"><title>2026-09-26: 54</title></rect>
+  <rect x="804" y="134" width="8" height="8" rx="2" fill="#7A3F22"><title>2026-09-25: 46</title></rect>
+  <rect x="804" y="144" width="8" height="8" rx="2" fill="#7A3F22"><title>2026-09-26: 54</title></rect>
   <rect x="814" y="84" width="8" height="8" rx="2" fill="#3B2A1A"><title>2026-09-27: 1</title></rect>
   <rect x="814" y="94" width="8" height="8" rx="2" fill="#141A24"><title>2026-09-28: 0</title></rect>
   <rect x="814" y="104" width="8" height="8" rx="2" fill="#3B2A1A"><title>2026-09-29: 5</title></rect>
   <rect x="814" y="114" width="8" height="8" rx="2" fill="#3B2A1A"><title>2026-09-30: 2</title></rect>
   <rect x="814" y="124" width="8" height="8" rx="2" fill="#3B2A1A"><title>2026-10-01: 14</title></rect>
-  <rect x="814" y="134" width="8" height="8" rx="2" fill="#7A3F22"><title>2026-10-02: 24</title></rect>
+  <rect x="814" y="134" width="8" height="8" rx="2" fill="#3B2A1A"><title>2026-10-02: 24</title></rect>
   <rect x="814" y="144" width="8" height="8" rx="2" fill="#7A3F22"><title>2026-10-03: 41</title></rect>
   <text x="824" y="76" font-family="'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="10" fill="#5A6B85" font-weight="400">Oct</text>
   <rect x="824" y="84" width="8" height="8" rx="2" fill="#7A3F22"><title>2026-10-04: 33</title></rect>
@@ -321,21 +321,21 @@
   <rect x="834" y="94" width="8" height="8" rx="2" fill="#141A24"><title>2026-10-12: 0</title></rect>
   <rect x="834" y="104" width="8" height="8" rx="2" fill="#3B2A1A"><title>2026-10-13: 1</title></rect>
   <rect x="834" y="114" width="8" height="8" rx="2" fill="#3B2A1A"><title>2026-10-14: 15</title></rect>
-  <rect x="834" y="124" width="8" height="8" rx="2" fill="#7A3F22"><title>2026-10-15: 27</title></rect>
+  <rect x="834" y="124" width="8" height="8" rx="2" fill="#3B2A1A"><title>2026-10-15: 27</title></rect>
   <rect x="834" y="134" width="8" height="8" rx="2" fill="#7A3F22"><title>2026-10-16: 38</title></rect>
   <rect x="834" y="144" width="8" height="8" rx="2" fill="#7A3F22"><title>2026-10-17: 32</title></rect>
   <rect x="844" y="84" width="8" height="8" rx="2" fill="#3B2A1A"><title>2026-10-18: 13</title></rect>
-  <rect x="844" y="94" width="8" height="8" rx="2" fill="#7A3F22"><title>2026-10-19: 24</title></rect>
+  <rect x="844" y="94" width="8" height="8" rx="2" fill="#3B2A1A"><title>2026-10-19: 24</title></rect>
   <rect x="844" y="104" width="8" height="8" rx="2" fill="#3B2A1A"><title>2026-10-20: 12</title></rect>
   <rect x="844" y="114" width="8" height="8" rx="2" fill="#3B2A1A"><title>2026-10-21: 19</title></rect>
   <rect x="844" y="124" width="8" height="8" rx="2" fill="#3B2A1A"><title>2026-10-22: 7</title></rect>
   <rect x="844" y="134" width="8" height="8" rx="2" fill="#7A3F22"><title>2026-10-23: 32</title></rect>
-  <rect x="844" y="144" width="8" height="8" rx="2" fill="#7A3F22"><title>2026-10-24: 24</title></rect>
+  <rect x="844" y="144" width="8" height="8" rx="2" fill="#3B2A1A"><title>2026-10-24: 24</title></rect>
   <rect x="854" y="84" width="8" height="8" rx="2" fill="#3B2A1A"><title>2026-10-25: 10</title></rect>
   <rect x="854" y="94" width="8" height="8" rx="2" fill="#3B2A1A"><title>2026-10-26: 16</title></rect>
   <rect x="854" y="104" width="8" height="8" rx="2" fill="#7A3F22"><title>2026-10-27: 31</title></rect>
-  <rect x="854" y="114" width="8" height="8" rx="2" fill="#7A3F22"><title>2026-10-28: 27</title></rect>
-  <rect x="854" y="124" width="8" height="8" rx="2" fill="#FF6B35"><title>2026-10-29: 86</title></rect>
+  <rect x="854" y="114" width="8" height="8" rx="2" fill="#3B2A1A"><title>2026-10-28: 27</title></rect>
+  <rect x="854" y="124" width="8" height="8" rx="2" fill="#D35A2E"><title>2026-10-29: 86</title></rect>
   <rect x="854" y="134" width="8" height="8" rx="2" fill="#3B2A1A"><title>2026-10-30: 4</title></rect>
   <rect x="854" y="144" width="8" height="8" rx="2" fill="#3B2A1A"><title>2026-10-31: 8</title></rect>
   <text x="864" y="76" font-family="'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="10" fill="#5A6B85" font-weight="400">Nov</text>
@@ -386,7 +386,7 @@
   <rect x="924" y="94" width="8" height="8" rx="2" fill="#3B2A1A"><title>2026-12-14: 5</title></rect>
   <rect x="924" y="104" width="8" height="8" rx="2" fill="#141A24"><title>2026-12-15: 0</title></rect>
   <rect x="924" y="114" width="8" height="8" rx="2" fill="#141A24"><title>2026-12-16: 0</title></rect>
-  <rect x="924" y="124" width="8" height="8" rx="2" fill="#7A3F22"><title>2026-12-17: 29</title></rect>
+  <rect x="924" y="124" width="8" height="8" rx="2" fill="#3B2A1A"><title>2026-12-17: 29</title></rect>
   <rect x="924" y="134" width="8" height="8" rx="2" fill="#141A24"><title>2026-12-18: 0</title></rect>
   <rect x="924" y="144" width="8" height="8" rx="2" fill="#141A24"><title>2026-12-19: 0</title></rect>
   <rect x="934" y="84" width="8" height="8" rx="2" fill="#3B2A1A"><title>2026-12-20: 1</title></rect>
@@ -396,9 +396,10 @@
   <rect x="934" y="124" width="8" height="8" rx="2" fill="#141A24"><title>2026-12-24: 0</title></rect>
   <rect x="934" y="134" width="8" height="8" rx="2" fill="#141A24"><title>2026-12-25: 0</title></rect>
   <rect x="934" y="144" width="8" height="8" rx="2" fill="#3B2A1A"><title>2026-12-26: 2</title></rect>
-  <rect x="944" y="84" width="8" height="8" rx="2" fill="#FF6B35"><title>2026-12-27: 79</title></rect>
-  <rect x="944" y="94" width="8" height="8" rx="2" fill="#141A24"><title>2026-12-28: 0</title></rect>
-  <text x="424" y="174" font-family="'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="11" fill="#5A6B85" font-weight="400">1,892 contributions in the last year</text>
+  <rect x="944" y="84" width="8" height="8" rx="2" fill="#FF6B35"><title>2026-12-27: 116</title></rect>
+  <rect x="944" y="94" width="8" height="8" rx="2" fill="#7A3F22"><title>2026-12-28: 39</title></rect>
+  <rect x="944" y="104" width="8" height="8" rx="2" fill="#141A24"><title>2026-12-29: 0</title></rect>
+  <text x="424" y="174" font-family="'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="11" fill="#5A6B85" font-weight="400">1,967 contributions in the last year</text>
   <text x="878" y="174" font-family="'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="10" fill="#5A6B85" font-weight="400" text-anchor="end">less</text>
   <rect x="886" y="166" width="8" height="8" rx="2" fill="#141A24"/>
   <rect x="896" y="166" width="8" height="8" rx="2" fill="#3B2A1A"/>
@@ -416,22 +417,22 @@
   <rect x="472" y="246" width="127.9" height="6" rx="3" fill="#FF6B35" opacity="0.6258601346297682"/>
   <text x="968" y="254" font-family="'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="12" fill="#E6EDF3" font-weight="400" text-anchor="end">1,710</text>
   <text x="424" y="276" font-family="'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="12" fill="#5A6B85" font-weight="400">2026</text>
-  <rect x="472" y="268" width="141.4" height="6" rx="3" fill="#FF6B35" opacity="0.6444745699326851"/>
-  <text x="968" y="276" font-family="'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="12" fill="#E6EDF3" font-weight="400" text-anchor="end">1,891</text>
+  <rect x="472" y="268" width="147.0" height="6" rx="3" fill="#FF6B35" opacity="0.6521877337322364"/>
+  <text x="968" y="276" font-family="'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="12" fill="#E6EDF3" font-weight="400" text-anchor="end">1,966</text>
   <line x1="32" y1="316" x2="968" y2="316" stroke="#1B2436"/>
   <text x="32" y="350" font-family="'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="11" fill="#5A6B85" font-weight="400" letter-spacing="2.5">LANGUAGES</text>
   <clipPath id="lb"><rect x="160" y="342" width="808" height="8" rx="4"/></clipPath><g clip-path="url(#lb)">
-  <rect x="160.0" y="342" width="108.2" height="8" fill="#f34b7d"/>
-  <rect x="267.7" y="342" width="54.4" height="8" fill="#dea584"/>
-  <rect x="321.6" y="342" width="216.0" height="8" fill="#555555"/>
-  <rect x="537.1" y="342" width="108.2" height="8" fill="#00ADD8"/>
-  <rect x="644.8" y="342" width="81.3" height="8" fill="#A97BFF"/>
-  <rect x="725.6" y="342" width="242.9" height="8" fill="#882B0F"/>
+  <rect x="160.0" y="342" width="104.8" height="8" fill="#f34b7d"/>
+  <rect x="264.3" y="342" width="78.7" height="8" fill="#dea584"/>
+  <rect x="342.5" y="342" width="209.0" height="8" fill="#555555"/>
+  <rect x="551.0" y="342" width="104.8" height="8" fill="#00ADD8"/>
+  <rect x="655.2" y="342" width="78.7" height="8" fill="#A97BFF"/>
+  <rect x="733.4" y="342" width="235.1" height="8" fill="#882B0F"/>
   </g>
   <circle cx="164" cy="374" r="4" fill="#f34b7d"/>
   <text x="174" y="378" font-family="'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="11.5" fill="#9FB0C8" font-weight="400">C++ · 4 repos</text>
   <circle cx="291.6" cy="374" r="4" fill="#dea584"/>
-  <text x="301.6" y="378" font-family="'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="11.5" fill="#9FB0C8" font-weight="400">Rust · 2 repos</text>
+  <text x="301.6" y="378" font-family="'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="11.5" fill="#9FB0C8" font-weight="400">Rust · 3 repos</text>
   <circle cx="426.40000000000003" cy="374" r="4" fill="#555555"/>
   <text x="436.40000000000003" y="378" font-family="'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="11.5" fill="#9FB0C8" font-weight="400">C · 8 repos</text>
   <circle cx="539.6" cy="374" r="4" fill="#00ADD8"/>
